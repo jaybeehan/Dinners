@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>What's for dinner?</title>
+<meta name="theme-color" content="#1f2a24">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍽️</text></svg>">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <h1>What's for <em>dinner?</em></h1>
+  <p class="sub" id="syncNote">Loading the list…</p>
+</header>
+
+<nav class="tabs" role="tablist">
+  <button class="tab active" data-tab="tonight">Tonight</button>
+  <button class="tab" data-tab="week">This week</button>
+  <button class="tab" data-tab="all">All dinners</button>
+  <button class="tab" data-tab="new">Try new</button>
+</nav>
+
+<main>
+  <!-- TONIGHT -->
+  <section id="tonight" class="panel active">
+    <div class="filters">
+      <div class="chips" data-filter="protein">
+        <span class="label">Protein</span>
+        <button class="chip on" data-v="any">Any</button>
+        <button class="chip" data-v="beef">🐄 Beef</button>
+        <button class="chip" data-v="chicken">🐔 Chicken</button>
+        <button class="chip" data-v="other">Other</button>
+      </div>
+      <div class="chips" data-filter="effort">
+        <span class="label">Effort</span>
+        <button class="chip on" data-v="any">Any</button>
+        <button class="chip" data-v="quick">⚡ Quick</button>
+        <button class="chip" data-v="lazy">🛋️ Lazy night</button>
+        <button class="chip" data-v="weekend">⏳ Worth the time</button>
+      </div>
+      <label class="toggle"><input type="checkbox" id="includeNew"> Mix in new ideas</label>
+    </div>
+
+    <div id="pickCard" class="pick empty">
+      <p class="hint">Can't decide? Tap the button.</p>
+    </div>
+    <div class="pick-actions">
+      <button id="spin" class="big">🎲 Pick for me</button>
+      <button id="makeIt" class="ghost" hidden>✅ We're making this</button>
+    </div>
+    <p class="fine">Picks favour dinners you haven't made recently.</p>
+  </section>
+
+  <!-- WEEK -->
+  <section id="week" class="panel">
+    <div class="week-controls">
+      <label>Nights
+        <select id="nights">
+          <option>5</option><option selected>7</option>
+        </select>
+      </label>
+      <label class="toggle"><input type="checkbox" id="weekNew" checked> One new idea</label>
+      <label class="toggle"><input type="checkbox" id="weekLazy" checked> One lazy night</label>
+      <button id="planWeek" class="big small">🗓️ Plan my week</button>
+    </div>
+    <ol id="weekList" class="week"></ol>
+    <div class="week-foot" id="weekFoot" hidden>
+      <span id="balance"></span>
+      <button id="copyWeek" class="ghost">📋 Copy plan</button>
+    </div>
+    <p class="fine">The plan alternates beef and chicken. 🔒 keeps a night when you re-plan, and 🔄 swaps just that night.</p>
+  </section>
+
+  <!-- ALL -->
+  <section id="all" class="panel">
+    <input id="search" type="search" placeholder="Search dinners…" autocomplete="off">
+    <div class="chips" data-filter="allProtein">
+      <button class="chip on" data-v="any">All</button>
+      <button class="chip" data-v="beef">🐄 Beef</button>
+      <button class="chip" data-v="chicken">🐔 Chicken</button>
+      <button class="chip" data-v="other">Other</button>
+      <button class="chip" data-v="fav">⭐ Favourites</button>
+    </div>
+    <div class="sortrow">
+      <label>Sort
+        <select id="sort">
+          <option value="stale">Longest since made</option>
+          <option value="name">A–Z</option>
+          <option value="count">Most made</option>
+        </select>
+      </label>
+    </div>
+    <ul id="allList" class="list"></ul>
+  </section>
+
+  <!-- NEW -->
+  <section id="new" class="panel">
+    <p class="intro">This tab has your <b>Unattempted ideas</b> tab plus new ground beef and chicken breast dinners. Tap <b>👍 Keep it</b> after you try one you like.</p>
+    <div class="chips" data-filter="newProtein">
+      <button class="chip on" data-v="any">All</button>
+      <button class="chip" data-v="beef">🐄 Beef</button>
+      <button class="chip" data-v="chicken">🐔 Chicken</button>
+    </div>
+    <ul id="newList" class="list"></ul>
+  </section>
+</main>
+
+<footer>
+  <a id="sheetLink" target="_blank" rel="noopener">Open the Dinners sheet ↗</a>
+  <button id="resetHist" class="linkish">Reset history on this device</button>
+</footer>
+
+<div id="toast" class="toast" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>
