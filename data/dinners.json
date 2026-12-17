@@ -1,79 +1,781 @@
 {
-  "sheetId": "16TSjbgbuWtCmgit8gl80JLxfO8nu5tOclmVbdJiMuXo",
-  "ours": [
-    {"name": "Marry me chicken", "protein": ["chicken"], "effort": "normal", "tags": ["pasta", "creamy"], "link": "https://littlesunnykitchen.com/marry-me-chicken/", "linkLabel": "Little Sunny Kitchen"},
-    {"name": "BLTs", "protein": ["pork"], "effort": "quick", "tags": ["sandwich"]},
-    {"name": "Jambalaya fettuccine", "protein": ["chicken", "pork"], "effort": "normal", "tags": ["pasta", "cajun"], "link": "https://candyjarchronicles.com/restaurant-style-fettuccine-jambalaya/", "linkLabel": "Candy Jar Chronicles"},
-    {"name": "Gnocchi thing", "protein": ["other"], "effort": "quick", "tags": ["pasta"], "link": "https://www.youtube.com/watch?v=zUBNjqkAC8w&t=362s", "linkLabel": "Sam the Cooking Guy"},
-    {"name": "Chicken caprese sammy", "protein": ["chicken"], "effort": "normal", "tags": ["sandwich"], "link": "https://www.youtube.com/watch?v=hEyE3l-0aW4&t=463s", "linkLabel": "Sam the Cooking Guy"},
-    {"name": "Burgers", "protein": ["beef"], "effort": "normal", "tags": ["grill"]},
-    {"name": "Spaghetti (and meatballs)", "protein": ["beef"], "effort": "normal", "tags": ["pasta"]},
-    {"name": "Perogies & meat", "protein": ["other"], "effort": "quick", "tags": ["comfort"]},
-    {"name": "Pizza", "protein": ["other"], "effort": "normal", "tags": ["comfort"]},
-    {"name": "Tacos", "protein": ["beef"], "effort": "quick", "tags": ["mexican"]},
-    {"name": "Chicken wings", "protein": ["chicken"], "effort": "normal", "tags": ["game night"]},
-    {"name": "Taco pizza", "protein": ["beef"], "effort": "normal", "tags": ["mexican"], "link": "https://www.youtube.com/watch?v=aYkomTZP9MM", "linkLabel": "Sam the Cooking Guy"},
-    {"name": "Chicken Caesar salad", "protein": ["chicken"], "effort": "quick", "tags": ["salad"]},
-    {"name": "Chili", "protein": ["beef"], "effort": "normal", "tags": ["soup & stew"]},
-    {"name": "Stir fry", "protein": ["chicken"], "effort": "quick", "tags": ["asian"]},
-    {"name": "Chopped cheese", "protein": ["beef"], "effort": "quick", "tags": ["sandwich"], "link": "https://www.youtube.com/watch?v=nDjxePZzeSA&t=221s", "linkLabel": "Lower-calorie chopped cheese"},
-    {"name": "Butter chicken", "protein": ["chicken"], "effort": "normal", "tags": ["curry"]},
-    {"name": "Fajitas", "protein": ["chicken"], "effort": "quick", "tags": ["mexican"]},
-    {"name": "Sweet & sour meatballs/chicken", "protein": ["beef", "chicken"], "effort": "normal", "tags": ["asian"]},
-    {"name": "Mushroom gravy", "protein": ["beef"], "effort": "normal", "tags": ["comfort"]},
-    {"name": "Fajita rice bowls", "protein": ["chicken"], "effort": "quick", "tags": ["mexican", "bowl"]},
-    {"name": "Russian chicken + rice", "protein": ["chicken"], "effort": "normal", "tags": ["comfort"]},
-    {"name": "Greek pasta salad and chicken", "protein": ["chicken"], "effort": "normal", "tags": ["salad", "greek"]},
-    {"name": "Broccoli/cauliflower soup", "protein": ["meatless"], "effort": "normal", "tags": ["soup & stew"]},
-    {"name": "Chicken stew", "protein": ["chicken"], "effort": "weekend", "tags": ["soup & stew"]},
-    {"name": "Meatballs and gravy", "protein": ["beef"], "effort": "normal", "tags": ["comfort"]},
-    {"name": "Quesadillas", "protein": ["chicken"], "effort": "quick", "tags": ["mexican"]},
-    {"name": "Curry beef stew", "protein": ["beef"], "effort": "weekend", "tags": ["soup & stew", "curry"], "link": "https://youtu.be/nk2YGLbWZtM", "linkLabel": "Anime with Alvin"},
-    {"name": "Toasted tomato sandwiches", "protein": ["meatless"], "effort": "lazy", "tags": ["sandwich"]},
-    {"name": "Wieners/beans/toast", "protein": ["pork"], "effort": "lazy", "tags": ["comfort"]},
-    {"name": "Grilled cheese", "protein": ["meatless"], "effort": "lazy", "tags": ["sandwich"]},
-    {"name": "Soup", "protein": ["other"], "effort": "lazy", "tags": ["soup & stew"]},
-    {"name": "Cheese quesadillas", "protein": ["meatless"], "effort": "lazy", "tags": ["mexican"]},
-    {"name": "Sandwiches", "protein": ["other"], "effort": "lazy", "tags": ["sandwich"]},
-    {"name": "Waffles/pancakes for dinner", "protein": ["meatless"], "effort": "lazy", "tags": ["breakfast for dinner"]},
-    {"name": "Lasagna soup", "protein": ["beef"], "effort": "normal", "tags": ["soup & stew", "pasta"], "link": "https://tastesbetterfromscratch.com/lasagna-soup/", "linkLabel": "Tastes Better From Scratch"}
-  ],
-  "unattempted": [
-    {"name": "Charred cream corn", "protein": ["meatless"], "effort": "normal", "tags": ["side"], "link": "https://www.youtube.com/watch?v=WlNvvCwOwzI", "linkLabel": "Sam the Cooking Guy"},
-    {"name": "Deep fried ribs", "protein": ["pork"], "effort": "weekend", "tags": ["game night"], "link": "https://www.youtube.com/watch?v=9Je1VZsI2G8", "linkLabel": "Sam the Cooking Guy"}
-  ],
-  "ideas": [
-    {"name": "Korean ground beef bowls", "protein": ["beef"], "effort": "quick", "tags": ["asian", "bowl"], "blurb": "Ground beef in soy, brown sugar, garlic and ginger over rice. 20 minutes."},
-    {"name": "Big Mac smash tacos", "protein": ["beef"], "effort": "quick", "tags": ["mexican", "game night"], "blurb": "Beef smashed thin onto tortillas in the pan, with Mac sauce, lettuce and pickles."},
-    {"name": "Homemade cheeseburger pasta", "protein": ["beef"], "effort": "quick", "tags": ["pasta", "comfort"], "blurb": "A one-pot, better-than-Hamburger-Helper version."},
-    {"name": "Sloppy joes", "protein": ["beef"], "effort": "quick", "tags": ["sandwich", "comfort"], "blurb": "Cheap and fast, and kids love them."},
-    {"name": "Shepherd's (cottage) pie", "protein": ["beef"], "effort": "weekend", "tags": ["comfort"], "blurb": "Beef and veg in gravy under mashed potatoes, with extra for leftovers."},
-    {"name": "Crunchwrap supreme", "protein": ["beef"], "effort": "normal", "tags": ["mexican"], "blurb": "Taco Bell at home: seasoned beef, nacho cheese and a tostada, folded and pan-crisped."},
-    {"name": "Taco soup", "protein": ["beef"], "effort": "quick", "tags": ["soup & stew", "mexican"], "blurb": "Dump-and-simmer soup using your taco night leftovers."},
-    {"name": "Stuffed peppers", "protein": ["beef"], "effort": "normal", "tags": ["comfort"], "blurb": "Beef, rice and tomato baked in bell peppers under cheese."},
-    {"name": "Ground beef & broccoli", "protein": ["beef"], "effort": "quick", "tags": ["asian"], "blurb": "Beef and broccoli made with ground beef. Done in 15 minutes."},
-    {"name": "Swedish meatballs", "protein": ["beef"], "effort": "normal", "tags": ["comfort"], "blurb": "Creamy gravy over egg noodles or mashed potatoes."},
-    {"name": "Philly cheesesteak sloppy joes", "protein": ["beef"], "effort": "quick", "tags": ["sandwich"], "blurb": "Ground beef, peppers, onions and provolone on toasted buns."},
-    {"name": "Beef enchilada casserole", "protein": ["beef"], "effort": "normal", "tags": ["mexican"], "blurb": "Layered tortillas, beef, sauce and cheese. Like lasagna, but Mexican."},
-    {"name": "Meatloaf & mashed potatoes", "protein": ["beef"], "effort": "weekend", "tags": ["comfort"], "blurb": "A classic, and the leftovers make great sandwiches."},
-    {"name": "Loaded sheet-pan nachos", "protein": ["beef"], "effort": "quick", "tags": ["mexican", "game night"], "blurb": "Beef, cheese, beans and toppings piled on one pan. Good for game night."},
-    {"name": "Salisbury steak", "protein": ["beef"], "effort": "normal", "tags": ["comfort"], "blurb": "Beef patties in onion-mushroom gravy, close to your mushroom gravy night."},
-    {"name": "Beef ramen noodle stir fry", "protein": ["beef"], "effort": "quick", "tags": ["asian"], "blurb": "Instant ramen noodles, ground beef, veg and a sweet soy sauce."},
-    {"name": "Chicken shawarma bowls", "protein": ["chicken"], "effort": "normal", "tags": ["bowl", "greek"], "blurb": "Spiced chicken breast with rice, cucumber, tomato and garlic sauce."},
-    {"name": "Honey garlic chicken", "protein": ["chicken"], "effort": "quick", "tags": ["asian"], "blurb": "Pan-seared chicken breast bites in a sticky sauce, served over rice."},
-    {"name": "Chicken parmesan", "protein": ["chicken"], "effort": "normal", "tags": ["pasta"], "blurb": "Breaded chicken breast, marinara and mozzarella over spaghetti."},
-    {"name": "Cajun chicken alfredo", "protein": ["chicken"], "effort": "quick", "tags": ["pasta", "cajun", "creamy"], "blurb": "If Marry Me Chicken is a hit, try this one."},
-    {"name": "Buffalo chicken wraps", "protein": ["chicken"], "effort": "quick", "tags": ["sandwich"], "blurb": "Crispy or grilled chicken breast, buffalo sauce, ranch and lettuce."},
-    {"name": "Chicken souvlaki", "protein": ["chicken"], "effort": "normal", "tags": ["greek", "grill"], "blurb": "Lemon-oregano skewers with tzatziki, pita and Greek salad."},
-    {"name": "Chicken pot pie", "protein": ["chicken"], "effort": "weekend", "tags": ["comfort"], "blurb": "A creamy filling under puff pastry, which is a shortcut that works."},
-    {"name": "Bang bang chicken", "protein": ["chicken"], "effort": "normal", "tags": ["asian"], "blurb": "Crispy chicken bites in a sweet chili mayo sauce."},
-    {"name": "Teriyaki chicken rice bowls", "protein": ["chicken"], "effort": "quick", "tags": ["asian", "bowl"], "blurb": "Homemade teriyaki with chicken breast, broccoli and rice."},
-    {"name": "Chicken enchiladas", "protein": ["chicken"], "effort": "normal", "tags": ["mexican"], "blurb": "Shredded chicken breast, salsa verde or red sauce, lots of cheese."},
-    {"name": "Chicken tortilla soup", "protein": ["chicken"], "effort": "normal", "tags": ["soup & stew", "mexican"], "blurb": "Easy in the slow cooker or Instant Pot."},
-    {"name": "Crispy chicken burgers", "protein": ["chicken"], "effort": "normal", "tags": ["sandwich"], "blurb": "Pounded, breaded breast with spicy mayo and pickles."},
-    {"name": "Chicken fried rice", "protein": ["chicken"], "effort": "quick", "tags": ["asian"], "blurb": "Best made with day-old rice."},
-    {"name": "Sheet-pan honey mustard chicken & potatoes", "protein": ["chicken"], "effort": "normal", "tags": ["comfort"], "blurb": "Everything goes on one pan, so there's almost no cleanup."},
-    {"name": "Orange chicken", "protein": ["chicken"], "effort": "normal", "tags": ["asian"], "blurb": "Better than takeout, and you can air-fry the chicken."},
-    {"name": "Lemon pepper chicken & rice", "protein": ["chicken"], "effort": "quick", "tags": ["comfort"], "blurb": "A simple weeknight standby."}
-  ]
+ "sheetId": "16TSjbgbuWtCmgit8gl80JLxfO8nu5tOclmVbdJiMuXo",
+ "ours": [
+  {
+   "name": "Marry me chicken",
+   "protein": [
+    "chicken"
+   ],
+   "effort": "normal",
+   "tags": [
+    "pasta",
+    "creamy"
+   ],
+   "link": "https://littlesunnykitchen.com/marry-me-chicken/",
+   "linkLabel": "Little Sunny Kitchen"
+  },
+  {
+   "name": "BLTs",
+   "protein": [
+    "pork"
+   ],
+   "effort": "quick",
+   "tags": [
+    "sandwich"
+   ]
+  },
+  {
+   "name": "Jambalaya fettuccine",
+   "protein": [
+    "chicken",
+    "pork"
+   ],
+   "effort": "normal",
+   "tags": [
+    "pasta",
+    "cajun"
+   ],
+   "link": "https://candyjarchronicles.com/restaurant-style-fettuccine-jambalaya/",
+   "linkLabel": "Candy Jar Chronicles"
+  },
+  {
+   "name": "Gnocchi thing",
+   "protein": [
+    "other"
+   ],
+   "effort": "quick",
+   "tags": [
+    "pasta"
+   ],
+   "link": "https://www.youtube.com/watch?v=zUBNjqkAC8w&t=362s",
+   "linkLabel": "Sam the Cooking Guy"
+  },
+  {
+   "name": "Chicken caprese sammy",
+   "protein": [
+    "chicken"
+   ],
+   "effort": "normal",
+   "tags": [
+    "sandwich"
+   ],
+   "link": "https://www.youtube.com/watch?v=hEyE3l-0aW4&t=463s",
+   "linkLabel": "Sam the Cooking Guy"
+  },
+  {
+   "name": "Burgers",
+   "protein": [
+    "beef"
+   ],
+   "effort": "normal",
+   "tags": [
+    "grill"
+   ]
+  },
+  {
+   "name": "Spaghetti (and meatballs)",
+   "protein": [
+    "beef"
+   ],
+   "effort": "normal",
+   "tags": [
+    "pasta"
+   ]
+  },
+  {
+   "name": "Perogies & meat",
+   "protein": [
+    "other"
+   ],
+   "effort": "quick",
+   "tags": [
+    "comfort"
+   ]
+  },
+  {
+   "name": "Pizza",
+   "protein": [
+    "other"
+   ],
+   "effort": "normal",
+   "tags": [
+    "comfort"
+   ]
+  },
+  {
+   "name": "Tacos",
+   "protein": [
+    "beef"
+   ],
+   "effort": "quick",
+   "tags": [
+    "mexican"
+   ]
+  },
+  {
+   "name": "Chicken wings",
+   "protein": [
+    "chicken"
+   ],
+   "effort": "normal",
+   "tags": [
+    "game night"
+   ]
+  },
+  {
+   "name": "Taco pizza",
+   "protein": [
+    "beef"
+   ],
+   "effort": "normal",
+   "tags": [
+    "mexican"
+   ],
+   "link": "https://www.youtube.com/watch?v=aYkomTZP9MM",
+   "linkLabel": "Sam the Cooking Guy"
+  },
+  {
+   "name": "Chicken Caesar salad",
+   "protein": [
+    "chicken"
+   ],
+   "effort": "quick",
+   "tags": [
+    "salad"
+   ]
+  },
+  {
+   "name": "Chili",
+   "protein": [
+    "beef"
+   ],
+   "effort": "normal",
+   "tags": [
+    "soup & stew"
+   ]
+  },
+  {
+   "name": "Stir fry",
+   "protein": [
+    "chicken"
+   ],
+   "effort": "quick",
+   "tags": [
+    "asian"
+   ]
+  },
+  {
+   "name": "Chopped cheese",
+   "protein": [
+    "beef"
+   ],
+   "effort": "quick",
+   "tags": [
+    "sandwich"
+   ],
+   "link": "https://www.youtube.com/watch?v=nDjxePZzeSA&t=221s",
+   "linkLabel": "Lower-calorie chopped cheese"
+  },
+  {
+   "name": "Butter chicken",
+   "protein": [
+    "chicken"
+   ],
+   "effort": "normal",
+   "tags": [
+    "curry"
+   ]
+  },
+  {
+   "name": "Fajitas",
+   "protein": [
+    "chicken"
+   ],
+   "effort": "quick",
+   "tags": [
+    "mexican"
+   ]
+  },
+  {
+   "name": "Sweet & sour meatballs/chicken",
+   "protein": [
+    "beef",
+    "chicken"
+   ],
+   "effort": "normal",
+   "tags": [
+    "asian"
+   ]
+  },
+  {
+   "name": "Mushroom gravy",
+   "protein": [
+    "beef"
+   ],
+   "effort": "normal",
+   "tags": [
+    "comfort"
+   ]
+  },
+  {
+   "name": "Fajita rice bowls",
+   "protein": [
+    "chicken"
+   ],
+   "effort": "quick",
+   "tags": [
+    "mexican",
+    "bowl"
+   ]
+  },
+  {
+   "name": "Russian chicken + rice",
+   "protein": [
+    "chicken"
+   ],
+   "effort": "normal",
+   "tags": [
+    "comfort"
+   ]
+  },
+  {
+   "name": "Greek pasta salad and chicken",
+   "protein": [
+    "chicken"
+   ],
+   "effort": "normal",
+   "tags": [
+    "salad",
+    "greek"
+   ]
+  },
+  {
+   "name": "Broccoli/cauliflower soup",
+   "protein": [
+    "meatless"
+   ],
+   "effort": "normal",
+   "tags": [
+    "soup & stew"
+   ]
+  },
+  {
+   "name": "Chicken stew",
+   "protein": [
+    "chicken"
+   ],
+   "effort": "weekend",
+   "tags": [
+    "soup & stew"
+   ]
+  },
+  {
+   "name": "Meatballs and gravy",
+   "protein": [
+    "beef"
+   ],
+   "effort": "normal",
+   "tags": [
+    "comfort"
+   ]
+  },
+  {
+   "name": "Quesadillas",
+   "protein": [
+    "chicken"
+   ],
+   "effort": "quick",
+   "tags": [
+    "mexican"
+   ]
+  },
+  {
+   "name": "Curry beef stew",
+   "protein": [
+    "beef"
+   ],
+   "effort": "weekend",
+   "tags": [
+    "soup & stew",
+    "curry"
+   ],
+   "link": "https://youtu.be/nk2YGLbWZtM",
+   "linkLabel": "Anime with Alvin"
+  },
+  {
+   "name": "Toasted tomato sandwiches",
+   "protein": [
+    "meatless"
+   ],
+   "effort": "lazy",
+   "tags": [
+    "sandwich"
+   ]
+  },
+  {
+   "name": "Wieners/beans/toast",
+   "protein": [
+    "pork"
+   ],
+   "effort": "lazy",
+   "tags": [
+    "comfort"
+   ]
+  },
+  {
+   "name": "Grilled cheese",
+   "protein": [
+    "meatless"
+   ],
+   "effort": "lazy",
+   "tags": [
+    "sandwich"
+   ]
+  },
+  {
+   "name": "Soup",
+   "protein": [
+    "other"
+   ],
+   "effort": "lazy",
+   "tags": [
+    "soup & stew"
+   ]
+  },
+  {
+   "name": "Cheese quesadillas",
+   "protein": [
+    "meatless"
+   ],
+   "effort": "lazy",
+   "tags": [
+    "mexican"
+   ]
+  },
+  {
+   "name": "Sandwiches",
+   "protein": [
+    "other"
+   ],
+   "effort": "lazy",
+   "tags": [
+    "sandwich"
+   ]
+  },
+  {
+   "name": "Waffles/pancakes for dinner",
+   "protein": [
+    "meatless"
+   ],
+   "effort": "lazy",
+   "tags": [
+    "breakfast for dinner"
+   ]
+  },
+  {
+   "name": "Lasagna soup",
+   "protein": [
+    "beef"
+   ],
+   "effort": "normal",
+   "tags": [
+    "soup & stew",
+    "pasta"
+   ],
+   "link": "https://tastesbetterfromscratch.com/lasagna-soup/",
+   "linkLabel": "Tastes Better From Scratch"
+  }
+ ],
+ "unattempted": [
+  {
+   "name": "Cream corn",
+   "protein": [
+    "meatless"
+   ],
+   "effort": "normal",
+   "tags": [
+    "side"
+   ],
+   "link": "https://www.youtube.com/watch?v=WlNvvCwOwzI",
+   "linkLabel": "Sam the Cooking Guy",
+   "blurb": "Charred creamed corn. Works as a side for burgers or ribs."
+  },
+  {
+   "name": "Ribs?",
+   "protein": [
+    "pork"
+   ],
+   "effort": "weekend",
+   "tags": [
+    "game night"
+   ],
+   "link": "https://www.youtube.com/watch?v=9Je1VZsI2G8",
+   "linkLabel": "Sam the Cooking Guy",
+   "blurb": "Deep-fried ribs from Sam the Cooking Guy."
+  },
+  {
+   "name": "Korean ground beef bowls",
+   "protein": [
+    "beef"
+   ],
+   "effort": "quick",
+   "tags": [
+    "asian",
+    "bowl"
+   ],
+   "blurb": "Ground beef in soy, brown sugar, garlic and ginger over rice. 20 minutes."
+  },
+  {
+   "name": "Big Mac smash tacos",
+   "protein": [
+    "beef"
+   ],
+   "effort": "quick",
+   "tags": [
+    "mexican",
+    "game night"
+   ],
+   "blurb": "Beef smashed thin onto tortillas in the pan, with Mac sauce, lettuce and pickles."
+  },
+  {
+   "name": "Homemade cheeseburger pasta",
+   "protein": [
+    "beef"
+   ],
+   "effort": "quick",
+   "tags": [
+    "pasta",
+    "comfort"
+   ],
+   "blurb": "A one-pot, better-than-Hamburger-Helper version."
+  },
+  {
+   "name": "Sloppy joes",
+   "protein": [
+    "beef"
+   ],
+   "effort": "quick",
+   "tags": [
+    "sandwich",
+    "comfort"
+   ],
+   "blurb": "Cheap and fast, and kids love them."
+  },
+  {
+   "name": "Shepherd's (cottage) pie",
+   "protein": [
+    "beef"
+   ],
+   "effort": "weekend",
+   "tags": [
+    "comfort"
+   ],
+   "blurb": "Beef and veg in gravy under mashed potatoes, with extra for leftovers."
+  },
+  {
+   "name": "Crunchwrap supreme",
+   "protein": [
+    "beef"
+   ],
+   "effort": "normal",
+   "tags": [
+    "mexican"
+   ],
+   "blurb": "Taco Bell at home: seasoned beef, nacho cheese and a tostada, folded and pan-crisped."
+  },
+  {
+   "name": "Taco soup",
+   "protein": [
+    "beef"
+   ],
+   "effort": "quick",
+   "tags": [
+    "soup & stew",
+    "mexican"
+   ],
+   "blurb": "Dump-and-simmer soup using your taco night leftovers."
+  },
+  {
+   "name": "Stuffed peppers",
+   "protein": [
+    "beef"
+   ],
+   "effort": "normal",
+   "tags": [
+    "comfort"
+   ],
+   "blurb": "Beef, rice and tomato baked in bell peppers under cheese."
+  },
+  {
+   "name": "Ground beef & broccoli",
+   "protein": [
+    "beef"
+   ],
+   "effort": "quick",
+   "tags": [
+    "asian"
+   ],
+   "blurb": "Beef and broccoli made with ground beef. Done in 15 minutes."
+  },
+  {
+   "name": "Swedish meatballs",
+   "protein": [
+    "beef"
+   ],
+   "effort": "normal",
+   "tags": [
+    "comfort"
+   ],
+   "blurb": "Creamy gravy over egg noodles or mashed potatoes."
+  },
+  {
+   "name": "Philly cheesesteak sloppy joes",
+   "protein": [
+    "beef"
+   ],
+   "effort": "quick",
+   "tags": [
+    "sandwich"
+   ],
+   "blurb": "Ground beef, peppers, onions and provolone on toasted buns."
+  },
+  {
+   "name": "Beef enchilada casserole",
+   "protein": [
+    "beef"
+   ],
+   "effort": "normal",
+   "tags": [
+    "mexican"
+   ],
+   "blurb": "Layered tortillas, beef, sauce and cheese. Like lasagna, but Mexican."
+  },
+  {
+   "name": "Meatloaf & mashed potatoes",
+   "protein": [
+    "beef"
+   ],
+   "effort": "weekend",
+   "tags": [
+    "comfort"
+   ],
+   "blurb": "A classic, and the leftovers make great sandwiches."
+  },
+  {
+   "name": "Loaded sheet-pan nachos",
+   "protein": [
+    "beef"
+   ],
+   "effort": "quick",
+   "tags": [
+    "mexican",
+    "game night"
+   ],
+   "blurb": "Beef, cheese, beans and toppings piled on one pan. Good for game night."
+  },
+  {
+   "name": "Salisbury steak",
+   "protein": [
+    "beef"
+   ],
+   "effort": "normal",
+   "tags": [
+    "comfort"
+   ],
+   "blurb": "Beef patties in onion-mushroom gravy, close to your mushroom gravy night."
+  },
+  {
+   "name": "Beef ramen noodle stir fry",
+   "protein": [
+    "beef"
+   ],
+   "effort": "quick",
+   "tags": [
+    "asian"
+   ],
+   "blurb": "Instant ramen noodles, ground beef, veg and a sweet soy sauce."
+  },
+  {
+   "name": "Chicken shawarma bowls",
+   "protein": [
+    "chicken"
+   ],
+   "effort": "normal",
+   "tags": [
+    "bowl",
+    "greek"
+   ],
+   "blurb": "Spiced chicken breast with rice, cucumber, tomato and garlic sauce."
+  },
+  {
+   "name": "Honey garlic chicken",
+   "protein": [
+    "chicken"
+   ],
+   "effort": "quick",
+   "tags": [
+    "asian"
+   ],
+   "blurb": "Pan-seared chicken breast bites in a sticky sauce, served over rice."
+  },
+  {
+   "name": "Chicken parmesan",
+   "protein": [
+    "chicken"
+   ],
+   "effort": "normal",
+   "tags": [
+    "pasta"
+   ],
+   "blurb": "Breaded chicken breast, marinara and mozzarella over spaghetti."
+  },
+  {
+   "name": "Cajun chicken alfredo",
+   "protein": [
+    "chicken"
+   ],
+   "effort": "quick",
+   "tags": [
+    "pasta",
+    "cajun",
+    "creamy"
+   ],
+   "blurb": "If Marry Me Chicken is a hit, try this one."
+  },
+  {
+   "name": "Buffalo chicken wraps",
+   "protein": [
+    "chicken"
+   ],
+   "effort": "quick",
+   "tags": [
+    "sandwich"
+   ],
+   "blurb": "Crispy or grilled chicken breast, buffalo sauce, ranch and lettuce."
+  },
+  {
+   "name": "Chicken souvlaki",
+   "protein": [
+    "chicken"
+   ],
+   "effort": "normal",
+   "tags": [
+    "greek",
+    "grill"
+   ],
+   "blurb": "Lemon-oregano skewers with tzatziki, pita and Greek salad."
+  },
+  {
+   "name": "Chicken pot pie",
+   "protein": [
+    "chicken"
+   ],
+   "effort": "weekend",
+   "tags": [
+    "comfort"
+   ],
+   "blurb": "A creamy filling under puff pastry, which is a shortcut that works."
+  },
+  {
+   "name": "Bang bang chicken",
+   "protein": [
+    "chicken"
+   ],
+   "effort": "normal",
+   "tags": [
+    "asian"
+   ],
+   "blurb": "Crispy chicken bites in a sweet chili mayo sauce."
+  },
+  {
+   "name": "Teriyaki chicken rice bowls",
+   "protein": [
+    "chicken"
+   ],
+   "effort": "quick",
+   "tags": [
+    "asian",
+    "bowl"
+   ],
+   "blurb": "Homemade teriyaki with chicken breast, broccoli and rice."
+  },
+  {
+   "name": "Chicken enchiladas",
+   "protein": [
+    "chicken"
+   ],
+   "effort": "normal",
+   "tags": [
+    "mexican"
+   ],
+   "blurb": "Shredded chicken breast, salsa verde or red sauce, lots of cheese."
+  },
+  {
+   "name": "Chicken tortilla soup",
+   "protein": [
+    "chicken"
+   ],
+   "effort": "normal",
+   "tags": [
+    "soup & stew",
+    "mexican"
+   ],
+   "blurb": "Easy in the slow cooker or Instant Pot."
+  },
+  {
+   "name": "Crispy chicken burgers",
+   "protein": [
+    "chicken"
+   ],
+   "effort": "normal",
+   "tags": [
+    "sandwich"
+   ],
+   "blurb": "Pounded, breaded breast with spicy mayo and pickles."
+  },
+  {
+   "name": "Chicken fried rice",
+   "protein": [
+    "chicken"
+   ],
+   "effort": "quick",
+   "tags": [
+    "asian"
+   ],
+   "blurb": "Best made with day-old rice."
+  },
+  {
+   "name": "Sheet-pan honey mustard chicken & potatoes",
+   "protein": [
+    "chicken"
+   ],
+   "effort": "normal",
+   "tags": [
+    "comfort"
+   ],
+   "blurb": "Everything goes on one pan, so there's almost no cleanup."
+  },
+  {
+   "name": "Orange chicken",
+   "protein": [
+    "chicken"
+   ],
+   "effort": "normal",
+   "tags": [
+    "asian"
+   ],
+   "blurb": "Better than takeout, and you can air-fry the chicken."
+  },
+  {
+   "name": "Lemon pepper chicken & rice",
+   "protein": [
+    "chicken"
+   ],
+   "effort": "quick",
+   "tags": [
+    "comfort"
+   ],
+   "blurb": "A simple weeknight standby."
+  }
+ ]
 }

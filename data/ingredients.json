@@ -1,0 +1,2172 @@
+{
+"marry me chicken": [
+[
+"Meat",
+"Chicken breasts",
+"1.5 lb"
+],
+[
+"Dairy & eggs",
+"Heavy cream",
+"1 cup"
+],
+[
+"Dairy & eggs",
+"Parmesan",
+""
+],
+[
+"Pantry",
+"Sun-dried tomatoes",
+""
+],
+[
+"Pantry",
+"Chicken broth",
+""
+],
+[
+"Produce",
+"Garlic",
+""
+],
+[
+"Pantry",
+"Pasta",
+"1 lb"
+]
+],
+"blts": [
+[
+"Meat",
+"Bacon",
+"1 lb"
+],
+[
+"Produce",
+"Lettuce",
+""
+],
+[
+"Produce",
+"Tomatoes",
+"3"
+],
+[
+"Bakery",
+"Bread",
+"1 loaf"
+],
+[
+"Pantry",
+"Mayo",
+""
+]
+],
+"jambalaya fettuccine": [
+[
+"Meat",
+"Chicken breasts",
+"1 lb"
+],
+[
+"Meat",
+"Smoked sausage",
+"1 pkg"
+],
+[
+"Pantry",
+"Fettuccine",
+"1 lb"
+],
+[
+"Dairy & eggs",
+"Heavy cream",
+"1 cup"
+],
+[
+"Produce",
+"Bell peppers",
+"2"
+],
+[
+"Produce",
+"Onion",
+"1"
+],
+[
+"Pantry",
+"Cajun seasoning",
+""
+]
+],
+"gnocchi thing": [
+[
+"Frozen",
+"Gnocchi",
+"1 pkg"
+],
+[
+"Meat",
+"Italian sausage",
+"1 lb"
+],
+[
+"Produce",
+"Spinach",
+""
+],
+[
+"Dairy & eggs",
+"Parmesan",
+""
+],
+[
+"Produce",
+"Garlic",
+""
+]
+],
+"chicken caprese sammy": [
+[
+"Meat",
+"Chicken breasts",
+"1.5 lb"
+],
+[
+"Dairy & eggs",
+"Fresh mozzarella",
+""
+],
+[
+"Produce",
+"Tomatoes",
+"2"
+],
+[
+"Produce",
+"Basil",
+""
+],
+[
+"Pantry",
+"Balsamic glaze",
+""
+],
+[
+"Bakery",
+"Ciabatta buns",
+"4"
+],
+[
+"Pantry",
+"Pesto",
+""
+]
+],
+"burgers": [
+[
+"Meat",
+"Ground beef",
+"1.5 lb"
+],
+[
+"Bakery",
+"Burger buns",
+"1 pkg"
+],
+[
+"Dairy & eggs",
+"Cheese slices",
+""
+],
+[
+"Produce",
+"Lettuce",
+""
+],
+[
+"Produce",
+"Tomatoes",
+"2"
+],
+[
+"Produce",
+"Onion",
+"1"
+],
+[
+"Pantry",
+"Pickles",
+""
+]
+],
+"spaghetti and meatballs": [
+[
+"Meat",
+"Ground beef",
+"1.5 lb"
+],
+[
+"Pantry",
+"Spaghetti",
+"1 lb"
+],
+[
+"Pantry",
+"Pasta sauce",
+"1 jar"
+],
+[
+"Dairy & eggs",
+"Parmesan",
+""
+],
+[
+"Bakery",
+"Garlic bread",
+""
+]
+],
+"perogies and meat": [
+[
+"Frozen",
+"Perogies",
+"1 bag"
+],
+[
+"Meat",
+"Kielbasa",
+"1 ring"
+],
+[
+"Produce",
+"Onion",
+"1"
+],
+[
+"Dairy & eggs",
+"Sour cream",
+""
+]
+],
+"pizza": [
+[
+"Bakery",
+"Pizza crusts",
+"2"
+],
+[
+"Pantry",
+"Pizza sauce",
+""
+],
+[
+"Dairy & eggs",
+"Mozzarella",
+"1 bag"
+],
+[
+"Meat",
+"Pepperoni",
+""
+]
+],
+"tacos": [
+[
+"Meat",
+"Ground beef",
+"1.5 lb"
+],
+[
+"Bakery",
+"Tortillas / shells",
+"1 pkg"
+],
+[
+"Pantry",
+"Taco seasoning",
+""
+],
+[
+"Dairy & eggs",
+"Shredded cheese",
+"1 bag"
+],
+[
+"Produce",
+"Lettuce",
+""
+],
+[
+"Produce",
+"Tomatoes",
+"2"
+],
+[
+"Dairy & eggs",
+"Sour cream",
+""
+],
+[
+"Pantry",
+"Salsa",
+""
+]
+],
+"chicken wings": [
+[
+"Meat",
+"Chicken wings",
+"3 lb"
+],
+[
+"Pantry",
+"Wing sauce",
+""
+],
+[
+"Produce",
+"Celery",
+""
+],
+[
+"Produce",
+"Carrots",
+""
+],
+[
+"Dairy & eggs",
+"Ranch / blue cheese",
+""
+]
+],
+"taco pizza": [
+[
+"Meat",
+"Ground beef",
+"1 lb"
+],
+[
+"Bakery",
+"Pizza crusts",
+"2"
+],
+[
+"Pantry",
+"Refried beans",
+"1 can"
+],
+[
+"Pantry",
+"Taco seasoning",
+""
+],
+[
+"Dairy & eggs",
+"Shredded cheese",
+"1 bag"
+],
+[
+"Produce",
+"Lettuce",
+""
+],
+[
+"Produce",
+"Tomatoes",
+"2"
+],
+[
+"Pantry",
+"Nacho chips",
+""
+]
+],
+"chicken caesar salad": [
+[
+"Meat",
+"Chicken breasts",
+"1.5 lb"
+],
+[
+"Produce",
+"Romaine",
+"2 heads"
+],
+[
+"Pantry",
+"Caesar dressing",
+""
+],
+[
+"Bakery",
+"Croutons",
+""
+],
+[
+"Dairy & eggs",
+"Parmesan",
+""
+],
+[
+"Meat",
+"Bacon bits",
+""
+]
+],
+"chili": [
+[
+"Meat",
+"Ground beef",
+"1.5 lb"
+],
+[
+"Pantry",
+"Kidney beans",
+"2 can"
+],
+[
+"Pantry",
+"Diced tomatoes",
+"2 can"
+],
+[
+"Produce",
+"Onion",
+"1"
+],
+[
+"Produce",
+"Bell peppers",
+"1"
+],
+[
+"Pantry",
+"Chili powder",
+""
+],
+[
+"Dairy & eggs",
+"Shredded cheese",
+"1 bag"
+]
+],
+"stir fry": [
+[
+"Meat",
+"Chicken breasts",
+"1.5 lb"
+],
+[
+"Frozen",
+"Stir-fry veg",
+"1 bag"
+],
+[
+"Pantry",
+"Stir-fry sauce",
+""
+],
+[
+"Pantry",
+"Rice",
+""
+]
+],
+"chopped cheese": [
+[
+"Meat",
+"Ground beef",
+"1.5 lb"
+],
+[
+"Bakery",
+"Hoagie rolls",
+"4"
+],
+[
+"Dairy & eggs",
+"Cheese slices",
+""
+],
+[
+"Produce",
+"Onion",
+"1"
+],
+[
+"Produce",
+"Lettuce",
+""
+],
+[
+"Produce",
+"Tomatoes",
+"2"
+]
+],
+"butter chicken": [
+[
+"Meat",
+"Chicken breasts",
+"1.5 lb"
+],
+[
+"Pantry",
+"Butter chicken sauce",
+"1 jar"
+],
+[
+"Pantry",
+"Rice",
+""
+],
+[
+"Bakery",
+"Naan",
+"1 pkg"
+]
+],
+"fajitas": [
+[
+"Meat",
+"Chicken breasts",
+"1.5 lb"
+],
+[
+"Produce",
+"Bell peppers",
+"3"
+],
+[
+"Produce",
+"Onion",
+"1"
+],
+[
+"Bakery",
+"Tortillas",
+"1 pkg"
+],
+[
+"Pantry",
+"Fajita seasoning",
+""
+],
+[
+"Dairy & eggs",
+"Sour cream",
+""
+],
+[
+"Pantry",
+"Salsa",
+""
+]
+],
+"sweet and sour meatballs chicken": [
+[
+"Frozen",
+"Frozen meatballs",
+"1 bag"
+],
+[
+"Pantry",
+"Sweet & sour sauce",
+""
+],
+[
+"Pantry",
+"Pineapple chunks",
+"1 can"
+],
+[
+"Produce",
+"Bell peppers",
+"1"
+],
+[
+"Pantry",
+"Rice",
+""
+]
+],
+"mushroom gravy": [
+[
+"Meat",
+"Ground beef",
+"1.5 lb"
+],
+[
+"Produce",
+"Mushrooms",
+"1 pkg"
+],
+[
+"Pantry",
+"Gravy mix",
+"2 pkg"
+],
+[
+"Produce",
+"Onion",
+"1"
+],
+[
+"Produce",
+"Potatoes",
+"3 lb"
+]
+],
+"fajita rice bowls": [
+[
+"Meat",
+"Chicken breasts",
+"1.5 lb"
+],
+[
+"Produce",
+"Bell peppers",
+"2"
+],
+[
+"Produce",
+"Onion",
+"1"
+],
+[
+"Pantry",
+"Rice",
+""
+],
+[
+"Pantry",
+"Black beans",
+"1 can"
+],
+[
+"Pantry",
+"Salsa",
+""
+],
+[
+"Dairy & eggs",
+"Shredded cheese",
+"1 bag"
+]
+],
+"russian chicken rice": [
+[
+"Meat",
+"Chicken breasts",
+"1.5 lb"
+],
+[
+"Pantry",
+"Russian dressing",
+""
+],
+[
+"Pantry",
+"Apricot jam",
+""
+],
+[
+"Pantry",
+"Onion soup mix",
+""
+],
+[
+"Pantry",
+"Rice",
+""
+]
+],
+"greek pasta salad and chicken": [
+[
+"Meat",
+"Chicken breasts",
+"1.5 lb"
+],
+[
+"Pantry",
+"Rotini",
+"1 lb"
+],
+[
+"Produce",
+"Cucumber",
+"1"
+],
+[
+"Produce",
+"Cherry tomatoes",
+""
+],
+[
+"Dairy & eggs",
+"Feta",
+""
+],
+[
+"Pantry",
+"Kalamata olives",
+""
+],
+[
+"Pantry",
+"Greek dressing",
+""
+]
+],
+"broccoli cauliflower soup": [
+[
+"Produce",
+"Broccoli",
+"1 head"
+],
+[
+"Produce",
+"Cauliflower",
+"1 head"
+],
+[
+"Dairy & eggs",
+"Cheddar",
+""
+],
+[
+"Pantry",
+"Chicken broth",
+""
+],
+[
+"Dairy & eggs",
+"Milk",
+""
+],
+[
+"Produce",
+"Onion",
+"1"
+],
+[
+"Bakery",
+"Bread",
+"1 loaf"
+]
+],
+"chicken stew": [
+[
+"Meat",
+"Chicken breasts",
+"1.5 lb"
+],
+[
+"Produce",
+"Potatoes",
+"2 lb"
+],
+[
+"Produce",
+"Carrots",
+""
+],
+[
+"Produce",
+"Celery",
+""
+],
+[
+"Produce",
+"Onion",
+"1"
+],
+[
+"Pantry",
+"Chicken broth",
+""
+],
+[
+"Frozen",
+"Peas",
+""
+]
+],
+"meatballs and gravy": [
+[
+"Meat",
+"Ground beef",
+"1.5 lb"
+],
+[
+"Pantry",
+"Gravy mix",
+"2 pkg"
+],
+[
+"Produce",
+"Potatoes",
+"3 lb"
+],
+[
+"Frozen",
+"Peas",
+""
+]
+],
+"quesadillas": [
+[
+"Meat",
+"Chicken breasts",
+"1 lb"
+],
+[
+"Bakery",
+"Tortillas",
+"1 pkg"
+],
+[
+"Dairy & eggs",
+"Shredded cheese",
+"1 bag"
+],
+[
+"Produce",
+"Bell peppers",
+"1"
+],
+[
+"Dairy & eggs",
+"Sour cream",
+""
+],
+[
+"Pantry",
+"Salsa",
+""
+]
+],
+"curry beef stew": [
+[
+"Meat",
+"Stewing beef",
+"2 lb"
+],
+[
+"Pantry",
+"Japanese curry roux",
+"1 box"
+],
+[
+"Produce",
+"Potatoes",
+"2 lb"
+],
+[
+"Produce",
+"Carrots",
+""
+],
+[
+"Produce",
+"Onion",
+"1"
+],
+[
+"Pantry",
+"Rice",
+""
+]
+],
+"toasted tomato sandwiches": [
+[
+"Bakery",
+"Bread",
+"1 loaf"
+],
+[
+"Produce",
+"Tomatoes",
+"3"
+],
+[
+"Pantry",
+"Mayo",
+""
+]
+],
+"wieners beans toast": [
+[
+"Meat",
+"Wieners",
+"1 pkg"
+],
+[
+"Pantry",
+"Baked beans",
+"2 can"
+],
+[
+"Bakery",
+"Bread",
+"1 loaf"
+]
+],
+"grilled cheese": [
+[
+"Bakery",
+"Bread",
+"1 loaf"
+],
+[
+"Dairy & eggs",
+"Cheese slices",
+""
+],
+[
+"Pantry",
+"Tomato soup",
+"2 can"
+]
+],
+"soup": [
+[
+"Pantry",
+"Canned soup",
+"4 can"
+],
+[
+"Bakery",
+"Crackers",
+""
+]
+],
+"cheese quesadillas": [
+[
+"Bakery",
+"Tortillas",
+"1 pkg"
+],
+[
+"Dairy & eggs",
+"Shredded cheese",
+"1 bag"
+],
+[
+"Pantry",
+"Salsa",
+""
+]
+],
+"sandwiches": [
+[
+"Bakery",
+"Bread",
+"1 loaf"
+],
+[
+"Meat",
+"Deli meat",
+""
+],
+[
+"Dairy & eggs",
+"Cheese slices",
+""
+],
+[
+"Produce",
+"Lettuce",
+""
+]
+],
+"waffles pancakes for dinner": [
+[
+"Pantry",
+"Pancake mix",
+""
+],
+[
+"Dairy & eggs",
+"Eggs",
+""
+],
+[
+"Meat",
+"Bacon",
+"1 lb"
+],
+[
+"Pantry",
+"Syrup",
+""
+],
+[
+"Produce",
+"Berries",
+""
+]
+],
+"lasagna soup": [
+[
+"Meat",
+"Ground beef",
+"1 lb"
+],
+[
+"Pantry",
+"Lasagna noodles",
+""
+],
+[
+"Pantry",
+"Crushed tomatoes",
+"1 can"
+],
+[
+"Pantry",
+"Chicken broth",
+""
+],
+[
+"Dairy & eggs",
+"Ricotta",
+""
+],
+[
+"Dairy & eggs",
+"Mozzarella",
+"1 bag"
+],
+[
+"Produce",
+"Onion",
+"1"
+]
+],
+"cream corn": [
+[
+"Frozen",
+"Corn",
+"1 bag"
+],
+[
+"Dairy & eggs",
+"Heavy cream",
+"1 cup"
+],
+[
+"Dairy & eggs",
+"Parmesan",
+""
+],
+[
+"Produce",
+"Jalape\u00f1o",
+""
+]
+],
+"ribs": [
+[
+"Meat",
+"Pork back ribs",
+"2 racks"
+],
+[
+"Pantry",
+"BBQ sauce",
+""
+],
+[
+"Pantry",
+"Flour",
+""
+]
+],
+"korean ground beef bowls": [
+[
+"Meat",
+"Ground beef",
+"1.5 lb"
+],
+[
+"Pantry",
+"Soy sauce",
+""
+],
+[
+"Pantry",
+"Brown sugar",
+""
+],
+[
+"Produce",
+"Garlic",
+""
+],
+[
+"Produce",
+"Ginger",
+""
+],
+[
+"Produce",
+"Green onions",
+""
+],
+[
+"Pantry",
+"Rice",
+""
+]
+],
+"big mac smash tacos": [
+[
+"Meat",
+"Ground beef",
+"1.5 lb"
+],
+[
+"Bakery",
+"Small tortillas",
+"1 pkg"
+],
+[
+"Dairy & eggs",
+"Cheese slices",
+""
+],
+[
+"Produce",
+"Lettuce",
+""
+],
+[
+"Pantry",
+"Pickles",
+""
+],
+[
+"Pantry",
+"Mayo",
+""
+],
+[
+"Produce",
+"Onion",
+"1"
+]
+],
+"homemade cheeseburger pasta": [
+[
+"Meat",
+"Ground beef",
+"1.5 lb"
+],
+[
+"Pantry",
+"Macaroni",
+"1 lb"
+],
+[
+"Dairy & eggs",
+"Cheddar",
+""
+],
+[
+"Dairy & eggs",
+"Milk",
+""
+],
+[
+"Pantry",
+"Beef broth",
+""
+],
+[
+"Pantry",
+"Tomato paste",
+""
+]
+],
+"sloppy joes": [
+[
+"Meat",
+"Ground beef",
+"1.5 lb"
+],
+[
+"Bakery",
+"Burger buns",
+"1 pkg"
+],
+[
+"Pantry",
+"Tomato sauce",
+"1 can"
+],
+[
+"Pantry",
+"Ketchup",
+""
+],
+[
+"Produce",
+"Onion",
+"1"
+]
+],
+"shepherd s cottage pie": [
+[
+"Meat",
+"Ground beef",
+"1.5 lb"
+],
+[
+"Produce",
+"Potatoes",
+"3 lb"
+],
+[
+"Frozen",
+"Peas & carrots",
+"1 bag"
+],
+[
+"Pantry",
+"Beef broth",
+""
+],
+[
+"Dairy & eggs",
+"Butter",
+""
+],
+[
+"Dairy & eggs",
+"Milk",
+""
+],
+[
+"Produce",
+"Onion",
+"1"
+]
+],
+"crunchwrap supreme": [
+[
+"Meat",
+"Ground beef",
+"1.5 lb"
+],
+[
+"Bakery",
+"Large tortillas",
+"1 pkg"
+],
+[
+"Pantry",
+"Tostada shells",
+""
+],
+[
+"Pantry",
+"Nacho cheese sauce",
+""
+],
+[
+"Pantry",
+"Taco seasoning",
+""
+],
+[
+"Produce",
+"Lettuce",
+""
+],
+[
+"Produce",
+"Tomatoes",
+"2"
+],
+[
+"Dairy & eggs",
+"Sour cream",
+""
+]
+],
+"taco soup": [
+[
+"Meat",
+"Ground beef",
+"1.5 lb"
+],
+[
+"Pantry",
+"Black beans",
+"1 can"
+],
+[
+"Pantry",
+"Diced tomatoes",
+"2 can"
+],
+[
+"Frozen",
+"Corn",
+"1 bag"
+],
+[
+"Pantry",
+"Taco seasoning",
+""
+],
+[
+"Dairy & eggs",
+"Shredded cheese",
+"1 bag"
+],
+[
+"Pantry",
+"Nacho chips",
+""
+]
+],
+"stuffed peppers": [
+[
+"Meat",
+"Ground beef",
+"1.5 lb"
+],
+[
+"Produce",
+"Bell peppers",
+"6"
+],
+[
+"Pantry",
+"Rice",
+""
+],
+[
+"Pantry",
+"Tomato sauce",
+"1 can"
+],
+[
+"Dairy & eggs",
+"Mozzarella",
+"1 bag"
+]
+],
+"ground beef and broccoli": [
+[
+"Meat",
+"Ground beef",
+"1.5 lb"
+],
+[
+"Produce",
+"Broccoli",
+"2 heads"
+],
+[
+"Pantry",
+"Soy sauce",
+""
+],
+[
+"Pantry",
+"Brown sugar",
+""
+],
+[
+"Produce",
+"Garlic",
+""
+],
+[
+"Pantry",
+"Rice",
+""
+]
+],
+"swedish meatballs": [
+[
+"Meat",
+"Ground beef",
+"1.5 lb"
+],
+[
+"Pantry",
+"Egg noodles",
+"1 bag"
+],
+[
+"Pantry",
+"Beef broth",
+""
+],
+[
+"Dairy & eggs",
+"Sour cream",
+""
+],
+[
+"Bakery",
+"Breadcrumbs",
+""
+],
+[
+"Dairy & eggs",
+"Eggs",
+""
+]
+],
+"philly cheesesteak sloppy joes": [
+[
+"Meat",
+"Ground beef",
+"1.5 lb"
+],
+[
+"Produce",
+"Bell peppers",
+"2"
+],
+[
+"Produce",
+"Onion",
+"1"
+],
+[
+"Produce",
+"Mushrooms",
+"1 pkg"
+],
+[
+"Dairy & eggs",
+"Provolone",
+""
+],
+[
+"Bakery",
+"Burger buns",
+"1 pkg"
+]
+],
+"beef enchilada casserole": [
+[
+"Meat",
+"Ground beef",
+"1.5 lb"
+],
+[
+"Bakery",
+"Tortillas",
+"1 pkg"
+],
+[
+"Pantry",
+"Enchilada sauce",
+"2 can"
+],
+[
+"Pantry",
+"Black beans",
+"1 can"
+],
+[
+"Dairy & eggs",
+"Shredded cheese",
+"1 bag"
+],
+[
+"Dairy & eggs",
+"Sour cream",
+""
+]
+],
+"meatloaf and mashed potatoes": [
+[
+"Meat",
+"Ground beef",
+"2 lb"
+],
+[
+"Bakery",
+"Breadcrumbs",
+""
+],
+[
+"Dairy & eggs",
+"Eggs",
+""
+],
+[
+"Pantry",
+"Ketchup",
+""
+],
+[
+"Produce",
+"Onion",
+"1"
+],
+[
+"Produce",
+"Potatoes",
+"3 lb"
+],
+[
+"Dairy & eggs",
+"Butter",
+""
+],
+[
+"Frozen",
+"Green beans",
+""
+]
+],
+"loaded sheet pan nachos": [
+[
+"Meat",
+"Ground beef",
+"1.5 lb"
+],
+[
+"Pantry",
+"Nacho chips",
+""
+],
+[
+"Dairy & eggs",
+"Shredded cheese",
+"2 bag"
+],
+[
+"Pantry",
+"Black beans",
+"1 can"
+],
+[
+"Produce",
+"Tomatoes",
+"2"
+],
+[
+"Produce",
+"Green onions",
+""
+],
+[
+"Dairy & eggs",
+"Sour cream",
+""
+],
+[
+"Pantry",
+"Salsa",
+""
+]
+],
+"salisbury steak": [
+[
+"Meat",
+"Ground beef",
+"1.5 lb"
+],
+[
+"Produce",
+"Mushrooms",
+"1 pkg"
+],
+[
+"Produce",
+"Onion",
+"1"
+],
+[
+"Pantry",
+"Beef broth",
+""
+],
+[
+"Produce",
+"Potatoes",
+"3 lb"
+],
+[
+"Frozen",
+"Peas",
+""
+]
+],
+"beef ramen noodle stir fry": [
+[
+"Meat",
+"Ground beef",
+"1.5 lb"
+],
+[
+"Pantry",
+"Instant ramen",
+"4 pkg"
+],
+[
+"Frozen",
+"Stir-fry veg",
+"1 bag"
+],
+[
+"Pantry",
+"Soy sauce",
+""
+],
+[
+"Pantry",
+"Brown sugar",
+""
+]
+],
+"chicken shawarma bowls": [
+[
+"Meat",
+"Chicken breasts",
+"1.5 lb"
+],
+[
+"Pantry",
+"Rice",
+""
+],
+[
+"Produce",
+"Cucumber",
+"1"
+],
+[
+"Produce",
+"Tomatoes",
+"2"
+],
+[
+"Produce",
+"Red onion",
+"1"
+],
+[
+"Dairy & eggs",
+"Greek yogurt",
+""
+],
+[
+"Produce",
+"Garlic",
+""
+],
+[
+"Produce",
+"Lemon",
+"1"
+],
+[
+"Bakery",
+"Pita",
+"1 pkg"
+]
+],
+"honey garlic chicken": [
+[
+"Meat",
+"Chicken breasts",
+"1.5 lb"
+],
+[
+"Pantry",
+"Honey",
+""
+],
+[
+"Pantry",
+"Soy sauce",
+""
+],
+[
+"Produce",
+"Garlic",
+""
+],
+[
+"Pantry",
+"Rice",
+""
+],
+[
+"Produce",
+"Broccoli",
+"1 head"
+]
+],
+"chicken parmesan": [
+[
+"Meat",
+"Chicken breasts",
+"1.5 lb"
+],
+[
+"Bakery",
+"Breadcrumbs",
+""
+],
+[
+"Dairy & eggs",
+"Eggs",
+""
+],
+[
+"Pantry",
+"Pasta sauce",
+"1 jar"
+],
+[
+"Dairy & eggs",
+"Mozzarella",
+"1 bag"
+],
+[
+"Dairy & eggs",
+"Parmesan",
+""
+],
+[
+"Pantry",
+"Spaghetti",
+"1 lb"
+]
+],
+"cajun chicken alfredo": [
+[
+"Meat",
+"Chicken breasts",
+"1.5 lb"
+],
+[
+"Pantry",
+"Fettuccine",
+"1 lb"
+],
+[
+"Dairy & eggs",
+"Heavy cream",
+"1 cup"
+],
+[
+"Dairy & eggs",
+"Parmesan",
+""
+],
+[
+"Pantry",
+"Cajun seasoning",
+""
+],
+[
+"Produce",
+"Garlic",
+""
+]
+],
+"buffalo chicken wraps": [
+[
+"Meat",
+"Chicken breasts",
+"1.5 lb"
+],
+[
+"Bakery",
+"Large tortillas",
+"1 pkg"
+],
+[
+"Pantry",
+"Buffalo sauce",
+""
+],
+[
+"Dairy & eggs",
+"Ranch / blue cheese",
+""
+],
+[
+"Produce",
+"Lettuce",
+""
+],
+[
+"Dairy & eggs",
+"Shredded cheese",
+"1 bag"
+]
+],
+"chicken souvlaki": [
+[
+"Meat",
+"Chicken breasts",
+"1.5 lb"
+],
+[
+"Produce",
+"Lemon",
+"2"
+],
+[
+"Bakery",
+"Pita",
+"1 pkg"
+],
+[
+"Dairy & eggs",
+"Tzatziki",
+""
+],
+[
+"Produce",
+"Cucumber",
+"1"
+],
+[
+"Produce",
+"Tomatoes",
+"2"
+],
+[
+"Dairy & eggs",
+"Feta",
+""
+],
+[
+"Pantry",
+"Rice",
+""
+]
+],
+"chicken pot pie": [
+[
+"Meat",
+"Chicken breasts",
+"1.5 lb"
+],
+[
+"Frozen",
+"Puff pastry",
+"1 pkg"
+],
+[
+"Frozen",
+"Peas & carrots",
+"1 bag"
+],
+[
+"Pantry",
+"Chicken broth",
+""
+],
+[
+"Dairy & eggs",
+"Milk",
+""
+],
+[
+"Produce",
+"Onion",
+"1"
+]
+],
+"bang bang chicken": [
+[
+"Meat",
+"Chicken breasts",
+"1.5 lb"
+],
+[
+"Pantry",
+"Sweet chili sauce",
+""
+],
+[
+"Pantry",
+"Mayo",
+""
+],
+[
+"Pantry",
+"Sriracha",
+""
+],
+[
+"Pantry",
+"Cornstarch",
+""
+],
+[
+"Pantry",
+"Rice",
+""
+],
+[
+"Produce",
+"Green onions",
+""
+]
+],
+"teriyaki chicken rice bowls": [
+[
+"Meat",
+"Chicken breasts",
+"1.5 lb"
+],
+[
+"Pantry",
+"Teriyaki sauce",
+""
+],
+[
+"Produce",
+"Broccoli",
+"1 head"
+],
+[
+"Pantry",
+"Rice",
+""
+],
+[
+"Produce",
+"Green onions",
+""
+]
+],
+"chicken enchiladas": [
+[
+"Meat",
+"Chicken breasts",
+"1.5 lb"
+],
+[
+"Bakery",
+"Tortillas",
+"1 pkg"
+],
+[
+"Pantry",
+"Enchilada sauce",
+"2 can"
+],
+[
+"Dairy & eggs",
+"Shredded cheese",
+"1 bag"
+],
+[
+"Dairy & eggs",
+"Sour cream",
+""
+]
+],
+"chicken tortilla soup": [
+[
+"Meat",
+"Chicken breasts",
+"1.5 lb"
+],
+[
+"Pantry",
+"Chicken broth",
+""
+],
+[
+"Pantry",
+"Black beans",
+"1 can"
+],
+[
+"Pantry",
+"Diced tomatoes",
+"1 can"
+],
+[
+"Frozen",
+"Corn",
+"1 bag"
+],
+[
+"Pantry",
+"Nacho chips",
+""
+],
+[
+"Produce",
+"Lime",
+"1"
+]
+],
+"crispy chicken burgers": [
+[
+"Meat",
+"Chicken breasts",
+"1.5 lb"
+],
+[
+"Bakery",
+"Burger buns",
+"1 pkg"
+],
+[
+"Bakery",
+"Panko",
+""
+],
+[
+"Dairy & eggs",
+"Eggs",
+""
+],
+[
+"Pantry",
+"Pickles",
+""
+],
+[
+"Pantry",
+"Mayo",
+""
+],
+[
+"Produce",
+"Lettuce",
+""
+]
+],
+"chicken fried rice": [
+[
+"Meat",
+"Chicken breasts",
+"1 lb"
+],
+[
+"Pantry",
+"Rice",
+""
+],
+[
+"Frozen",
+"Peas & carrots",
+"1 bag"
+],
+[
+"Dairy & eggs",
+"Eggs",
+""
+],
+[
+"Pantry",
+"Soy sauce",
+""
+],
+[
+"Produce",
+"Green onions",
+""
+]
+],
+"sheet pan honey mustard chicken and potatoes": [
+[
+"Meat",
+"Chicken breasts",
+"1.5 lb"
+],
+[
+"Produce",
+"Baby potatoes",
+"2 lb"
+],
+[
+"Pantry",
+"Honey",
+""
+],
+[
+"Pantry",
+"Dijon mustard",
+""
+],
+[
+"Produce",
+"Broccoli",
+"1 head"
+]
+],
+"orange chicken": [
+[
+"Meat",
+"Chicken breasts",
+"1.5 lb"
+],
+[
+"Produce",
+"Oranges",
+"2"
+],
+[
+"Pantry",
+"Cornstarch",
+""
+],
+[
+"Pantry",
+"Soy sauce",
+""
+],
+[
+"Pantry",
+"Brown sugar",
+""
+],
+[
+"Pantry",
+"Rice",
+""
+]
+],
+"lemon pepper chicken and rice": [
+[
+"Meat",
+"Chicken breasts",
+"1.5 lb"
+],
+[
+"Produce",
+"Lemon",
+"2"
+],
+[
+"Pantry",
+"Lemon pepper seasoning",
+""
+],
+[
+"Pantry",
+"Rice",
+""
+],
+[
+"Frozen",
+"Green beans",
+""
+]
+]
+}

@@ -21,6 +21,7 @@
 <nav class="tabs" role="tablist">
   <button class="tab active" data-tab="tonight">Tonight</button>
   <button class="tab" data-tab="week">This week</button>
+  <button class="tab" data-tab="groceries">Groceries</button>
   <button class="tab" data-tab="all">All dinners</button>
   <button class="tab" data-tab="new">Try new</button>
 </nav>
@@ -28,6 +29,7 @@
 <main>
   <!-- TONIGHT -->
   <section id="tonight" class="panel active">
+    <div id="planBanner" class="banner" hidden></div>
     <div class="filters">
       <div class="chips" data-filter="protein">
         <span class="label">Protein</span>
@@ -54,6 +56,18 @@
       <button id="makeIt" class="ghost" hidden>✅ We're making this</button>
     </div>
     <p class="fine">Picks favour dinners you haven't made recently.</p>
+
+    <details class="fridge" id="fridgeBox">
+      <summary>🧊 Got something to use up?</summary>
+      <p class="fine">Add what's in the fridge or pantry, and the dinners that use the most of it come up first.</p>
+      <div class="fridge-input">
+        <input id="fridgeIn" list="ingList" placeholder="e.g. bell peppers, sour cream…" autocomplete="off">
+        <button id="fridgeAdd" class="ghost">Add</button>
+      </div>
+      <datalist id="ingList"></datalist>
+      <div id="fridgeChips" class="chips"></div>
+      <ul id="fridgeList" class="list"></ul>
+    </details>
   </section>
 
   <!-- WEEK -->
@@ -71,9 +85,27 @@
     <ol id="weekList" class="week"></ol>
     <div class="week-foot" id="weekFoot" hidden>
       <span id="balance"></span>
-      <button id="copyWeek" class="ghost">📋 Copy plan</button>
+      <span class="foot-btns">
+        <button id="shareWeek" class="ghost">🔗 Share</button>
+        <button id="copyWeek" class="ghost">📋 Copy</button>
+      </span>
     </div>
     <p class="fine">The plan alternates beef and chicken. 🔒 keeps a night when you re-plan, and 🔄 swaps just that night.</p>
+  </section>
+
+  <!-- GROCERIES -->
+  <section id="groceries" class="panel">
+    <div id="groEmpty" class="intro">Plan your week first, and the grocery list builds itself.</div>
+    <div id="groBody" hidden>
+      <div id="proteinTotals" class="totals"></div>
+      <label class="toggle"><input type="checkbox" id="hidePantry"> Hide pantry staples (spices, sauces, rice…)</label>
+      <div id="groList"></div>
+      <div class="pick-actions">
+        <button id="copyGro" class="ghost">📋 Copy list</button>
+        <button id="clearGro" class="ghost">Uncheck all</button>
+      </div>
+      <p class="fine">Amounts are rough guesses for a family of four with teenagers. Quantities add up across the week, and tapping an item checks it off.</p>
+    </div>
   </section>
 
   <!-- ALL -->
@@ -100,7 +132,7 @@
 
   <!-- NEW -->
   <section id="new" class="panel">
-    <p class="intro">This tab has your <b>Unattempted ideas</b> tab plus new ground beef and chicken breast dinners. Tap <b>👍 Keep it</b> after you try one you like.</p>
+    <p class="intro">This is your sheet's <b>Unattempted ideas</b> tab. Tap <b>👍 Keep it</b> after you try one you like, and move it to Sheet1 when you get a chance so every device has it.</p>
     <div class="chips" data-filter="newProtein">
       <button class="chip on" data-v="any">All</button>
       <button class="chip" data-v="beef">🐄 Beef</button>
